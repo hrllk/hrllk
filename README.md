@@ -1,14 +1,9 @@
-
-
 ## About Me
 
-### Getting to the Root of Problems
+It's not done until it's simple.
 
-I start by understanding the real problem before improving a solution.
+## Posts
 
-I break complex problems into smaller parts, question assumptions, and build simple solutions from the basics.
-
-##  Posts
 <!-- Posts:START -->
 - [모던 GitHub Actions CI Flow: Workflow Quick Started](https://hrllk.github.io/github-actions-workflow-writing.html)
 - [모던 GitHub Actions CI Flow: 프롤로그 CI 개요](https://hrllk.github.io/github-standard-ci-flow.html)
